@@ -1,0 +1,14 @@
+docs/provider-quirks.md
+  h_9df9c32c3f321d 194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "afa983de13c8e96543586323142c1b684f085e50",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
