@@ -1,0 +1,18 @@
+packages/ai/src/providers/anthropic-argument-names.ts
+  h_9df9c32c3f321d 19-77,93-98,104-107,115,131-140,145-151,160-161,165-171
+packages/ai/src/providers/anthropic.ts
+  h_9df9c32c3f321d 176,1872-1873,2065-2066,2068,2556-2562,2565-2566,2569-2571,2621-2622,2628,2634
+packages/ai/test/anthropic-argument-names.test.ts
+  h_9df9c32c3f321d 5,25,121,125-126,128-130,138-142,264-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e0de1d101519ed2d81e8d54e7de8e9dd90470e4d",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
