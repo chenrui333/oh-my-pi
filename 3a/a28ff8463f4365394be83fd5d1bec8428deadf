@@ -1,0 +1,14 @@
+packages/coding-agent/test/session-manager/reused-tty.test.ts
+  h_9df9c32c3f321d 3,45-93,96,133-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3aa28ff8463f4365394be83fd5d1bec8428deadf",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
